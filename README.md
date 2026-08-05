@@ -1,1 +1,1 @@
-![BONES](https://files.catbox.moe/dmtj5e.png)
+![BONES](https://files.catbox.moe/otf965.png)
